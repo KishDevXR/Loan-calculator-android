@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Loan Calculator</string>
+    <string name="calculate_emi">Calculate EMI</string>
+    <string name="loan_amount_hint">Loan Amount (₹)</string>
+    <string name="interest_rate_hint">Interest Rate (%)</string>
+    <string name="loan_tenure_hint">Loan Tenure (Months)</string>
+    <string name="monthly_emi">Monthly EMI:</string>
+    <string name="total_amount">Total Amount:</string>
+    <string name="total_interest">Total Interest:</string>
+    <string name="loan_calculation_results">Loan Calculation Results</string>
+    
+    <!-- Loan Types -->
+    <string-array name="loan_types">
+        <item>Home Loan</item>
+        <item>Personal Loan</item>
+        <item>Car Loan</item>
+        <item>Education Loan</item>
+        <item>Business Loan</item>
+    </string-array>
+    
+    <!-- Profile Types -->
+    <string-array name="profile_types">
+        <item>Salaried</item>
+        <item>Self Employed</item>
+        <item>Professional</item>
+        <item>Business</item>
+    </string-array>
+    
+    <!-- Error Messages -->
+    <string name="error_empty_field">This field cannot be empty</string>
+    <string name="error_invalid_amount">Please enter a valid loan amount</string>
+    <string name="error_invalid_rate">Please enter a valid interest rate</string>
+    <string name="error_invalid_tenure">Please enter a valid loan tenure</string>
+    <string name="calculation_error">Error in calculation. Please check your inputs.</string>
+</resources>
